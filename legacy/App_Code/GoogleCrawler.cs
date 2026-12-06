@@ -12,7 +12,6 @@ using System.Web.Script.Serialization;
 public static class GoogleCrawler
 {
     // Serper.dev API 키 (Dashboard에서 발급)
-    private const string ApiKey = "f8658f4353d2ecc4db97c01f5f57701109bb5491";
 
     /// <summary>
     /// Serper.dev로 구글 검색 결과를 가져온다.
